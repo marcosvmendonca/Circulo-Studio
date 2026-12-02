@@ -1,0 +1,8 @@
+{
+  "name": "Círculo Studio",
+  "description": "Editor simples em lote que transforma várias fotos em círculos perfeitos e expande automaticamente imagens que não encaixam usando IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
